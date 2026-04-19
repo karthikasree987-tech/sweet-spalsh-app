@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Splash</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-leaves">
+        <!-- SVG leaves will be injected via JS or CSS -->
+    </div>
+    
+    <main class="container">
+        <header>
+            <h1>Sweet Splash</h1>
+            <p class="subtitle">Create magical Diwali sweets with AI</p>
+        </header>
+
+        <section class="api-key-section card">
+            <label for="apiKey">Groq API Key</label>
+            <input type="password" id="apiKey" placeholder="Enter your Groq API Key..." />
+            <p class="help-text">Your key stays in your browser. We need it to cook the magic!</p>
+        </section>
+
+        <section class="ingredients-section card">
+            <h2>Select Ingredients</h2>
+            <p class="light-green-text">Pick 3 ingredients to cook your magic sweet!</p>
+            <div class="ingredient-group">
+                <label for="ingredientA">Base Ingredient (A)</label>
+                <select id="ingredientA">
+                    <option value="Milk">Milk</option>
+                    <option value="Besan (Gram Flour)">Besan (Gram Flour)</option>
+                    <option value="Coconut">Coconut</option>
+                    <option value="Paneer">Paneer</option>
+                </select>
+            </div>
+            <div class="ingredient-group">
+                <label for="ingredientB">Sweetener/Flavor (B)</label>
+                <select id="ingredientB">
+                    <option value="Sugar & Cardamom">Sugar & Cardamom</option>
+                    <option value="Jaggery & Nutmeg">Jaggery & Nutmeg</option>
+                    <option value="Rose Water & Saffron">Rose Water & Saffron</option>
+                    <option value="Condensed Milk">Condensed Milk</option>
+                </select>
+            </div>
+            <div class="ingredient-group">
+                <label for="ingredientC">Garnish (C)</label>
+                <select id="ingredientC">
+                    <option value="Pistachios">Pistachios</option>
+                    <option value="Almonds">Almonds</option>
+                    <option value="Edible Silver Foil (Vark)">Edible Silver Foil (Vark)</option>
+                    <option value="Cashews & Raisins">Cashews & Raisins</option>
+                </select>
+            </div>
+            
+            <button id="cookBtn" class="btn-primary">Cook Magic</button>
+        </section>
+
+        <section id="resultSection" class="result-section card hidden">
+            <div class="loader hidden" id="loader">Cooking up something sweet...</div>
+            <div id="recipeOutput" class="recipe-content hidden">
+                <!-- AI response will appear here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
